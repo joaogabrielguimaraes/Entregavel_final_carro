@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-950 text-white;
+}
+
+@layer components {
+  .campo {
+    @apply w-full rounded-lg border-2 border-gray-400 bg-slate-900 p-2;
+  }
+
+  .botao {
+    @apply rounded-lg border-2 border-gray-400 p-2 hover:cursor-pointer hover:bg-cyan-900;
+  }
+
+  .botao-excluir {
+    @apply rounded-lg border-2 border-gray-400 bg-red-700 p-2 hover:cursor-pointer hover:bg-red-900;
+  }
+
+  .caixa-formulario {
+    @apply flex w-full justify-center p-6;
+  }
+
+  .formulario {
+    @apply flex w-full max-w-md flex-col gap-4 rounded-xl border-2 border-gray-400 p-6;
+  }
+
+  .titulo-formulario {
+    @apply text-center text-2xl font-bold;
+  }
+
+  .item-lista {
+    @apply flex items-center justify-between gap-4 rounded-xl border border-slate-700 bg-slate-800 p-5;
+  }
+}
