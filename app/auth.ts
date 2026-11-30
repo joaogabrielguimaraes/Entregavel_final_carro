@@ -7,7 +7,14 @@ import { jwtVerify, SignJWT } from "jose";
 import type { SessionPayload } from "@/lib/session";
 
 const jwtSecret = process.env.JWT_SECRET;
+
+if (!jwtSecret) {
+  throw new Error("JWT_SECRET não configurado.");
+}
+
 const encodedJwtSecret = new TextEncoder().encode(jwtSecret);
+
+
 
 export async function deleteSession() {
   const cookieStore = await cookies();
